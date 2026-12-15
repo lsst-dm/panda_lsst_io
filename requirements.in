@@ -5,3 +5,7 @@
 
 documenteer
 lsst-sphinx-bootstrap-theme>=0.2.0,<0.3.0
+
+# lsst-sphinx-bootstrap-theme imports pkg_resources. New virtual environments
+# no longer include setuptools, and setuptools 82 removed pkg_resources.
+setuptools<81
