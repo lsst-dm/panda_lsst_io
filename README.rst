@@ -17,7 +17,8 @@ Install `tox <https://tox.wiki/en/latest/>`__ and `pre-commit <https://pre-commi
     make init
 
 The documentation source files are located in the ``src/`` directory.
-You can run a Sphinx build through tox::
+The site is configured in ``documenteer.toml`` (see the `Documenteer documentation <https://documenteer.lsst.io/guides/>`__).
+You can run a Sphinx build through tox, which needs Python 3.12 or later (GitHub Actions uses Python 3.14)::
 
     tox -e sphinx
 
@@ -46,7 +47,7 @@ Refreshing the Python dependencies
 
 For repeatability, this project uses Python dependencies defined in ``requirements.txt``, which are installed in virtual environments managed by tox.
 
-If you need to update these dependencies (e.g., to get a new version of Sphinx), run::
+If you need to update these dependencies (e.g., to get a new version of Sphinx), run this with Python 3.14, the version that GitHub Actions builds with::
 
     make update
 
