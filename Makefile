@@ -19,8 +19,7 @@ clean:
 
 .PHONY: update-deps
 update-deps:
-	# The pip pin is temporary, for a pip-tools incompatibility
-	pip install --upgrade pip-tools "pip<22" setuptools
+	pip install --upgrade pip-tools pip setuptools
 	pip-compile --upgrade --build-isolation --output-file requirements.txt requirements.in
 
 update: update-deps init
