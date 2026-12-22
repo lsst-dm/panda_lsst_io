@@ -1,0 +1,31 @@
+[project]
+title = "PanDA User Guide"
+copyright = "2022 Association of Universities for Research in Astronomy, Inc. (AURA)"
+base_url = "https://panda.lsst.io"
+github_url = "https://github.com/lsst-dm/panda_lsst_io"
+
+[sphinx]
+exclude = [
+    # rst files meant to be used for include directives
+    "**/*.in.rst",
+]
+
+[sphinx.intersphinx.projects]
+python = "https://docs.python.org/3/"
+pipelines = "https://pipelines.lsst.io/"
+
+[sphinx.linkcheck]
+# Regular expressions matched against the start of each URL.
+ignore = [
+    # The linkcheck build often failed when trying to check the actual LSP
+    # URLs, so we need to ignore those URLs here.
+    '^https://lsst-lsp-stable\.ncsa\.illinois\.edu',
+    '^https://lsst-lsp-int\.ncsa\.illinois\.edu',
+    '^https://lsst-nts-k8s\.ncsa\.illinois\.edu',
+    '^https://base-lsp\.lsst\.codes',
+    '^https://summit-lsp\.lsst\.codes',
+    '^https://tucson-test-stand\.lsst\.codes',
+    '^https://data-dev\.lsst\.codes',
+    '^https://data-int\.lsst\.codes',
+    '^http(s)*://ls.st',
+]
